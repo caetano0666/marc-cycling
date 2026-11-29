@@ -111,15 +111,15 @@ section{position:relative}
 .mh-content{position:relative; z-index:2; padding:34px 0 30px}
 
 .mh-title{
-  /* h1,h2,h3 e uppercase Oswald no resto do site. A hero pede a capitalizacao
-     escrita no briefing e uma fonte nao condensada, entao sobrescreve as duas. */
-  font-family:'Inter',system-ui,sans-serif; font-weight:700; text-transform:none;
-  font-size:clamp(29px,5.6vw,46px); line-height:1.08; letter-spacing:-.015em;
+  /* 29/11/2026, decisao do Caetano: o titulo da hero passa a seguir o estilo dos
+     titulos do site (Oswald, caixa alta). Antes era Inter sem caixa alta, por briefing antigo. */
+  font-family:'Oswald',sans-serif; font-weight:700; text-transform:uppercase;
+  font-size:clamp(40px,7vw,66px); line-height:1.0; letter-spacing:.01em;
   color:var(--mh-paper); margin:0;
 }
 .mh-benefit{
-  font-family:'Inter',system-ui,sans-serif; font-weight:700;
-  font-size:clamp(21px,4.6vw,31px); line-height:1.15;
+  font-family:'Oswald',sans-serif; font-weight:700; text-transform:uppercase;
+  font-size:clamp(24px,4.6vw,34px); line-height:1.15; letter-spacing:.01em;
   color:var(--mh-yellow); margin:12px 0 0;
 }
 .mh-support{
@@ -760,7 +760,7 @@ table.cmp{width:100%; border-collapse:collapse}
   <div class="mh-shell">
 
     <div class="mh-content">
-      <h1 class="mh-title">Mobile Bike &amp; E-Bike Repair</h1>
+      <h1 class="mh-title">Mobile Bike &amp; E&#8209;Bike Repair</h1>
       <p class="mh-benefit">We come to you.</p>
       <p class="mh-support">Bike repairs and maintenance at your home or office.</p>
       <p class="mh-region">Broward County &amp; South Florida</p>
