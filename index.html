@@ -705,6 +705,25 @@ table.cmp{width:100%; border-collapse:collapse}
   .lang-badge-wrap{position:static; padding:0 22px; margin:0 auto 4px; justify-content:flex-end}
   .hero{padding-top:20px}
 }
+
+/* ================= NEED PICKER + HOW WE WORK (29/11/2026) ================= */
+.need-sec{padding:34px 0 10px}
+.need-sec h2{font-size:26px; margin:0 0 16px}
+.need-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px}
+.need{display:block; background:var(--bg2); border:1px solid var(--line2); border-radius:14px; padding:16px 18px; color:var(--ink); text-decoration:none; transition:border-color .15s}
+.need:hover,.need:focus-visible{border-color:var(--yellow)}
+.need:focus-visible{outline:3px solid var(--yellow); outline-offset:2px}
+.need b{display:block; font-size:17px; margin-bottom:4px}
+.need span{color:var(--yellow); font-weight:700; font-size:15px}
+.need.ask{border-style:dashed}
+.need.ask span{color:var(--muted2); font-weight:600}
+@media (max-width:599px){.need-grid{grid-template-columns:1fr 1fr; gap:10px}.need{padding:14px}.need b{font-size:15.5px}.need span{font-size:14px}.need.ask{grid-column:1/-1}}
+.trust-sec{padding:18px 0 10px}
+.trust-box{background:var(--bg2); border:1px solid var(--line); border-radius:14px; padding:20px 22px}
+.trust-box h2{font-size:22px; margin:0 0 10px}
+.trust-box ul{margin:0; padding:0; list-style:none; display:grid; gap:8px}
+.trust-box li{color:var(--muted2); font-size:15.5px; line-height:1.45; padding-left:24px; position:relative}
+.trust-box li::before{content:"\2713"; position:absolute; left:0; color:var(--yellow); font-weight:800}
 </style>
 </head>
 <body>
@@ -720,7 +739,7 @@ table.cmp{width:100%; border-collapse:collapse}
       <a href="#area">Service area</a>
       <a href="#credentials">Credentials</a>
       <a href="#faq">FAQ</a>
-      <a href="https://g.page/marccycling/review" target="_blank" rel="noopener">Reviews</a>
+      <a href="https://g.page/marccycling" target="_blank" rel="noopener">Reviews</a>
     </nav>
     <a class="nav-call" href="tel:+17542525245" onclick="trackCall()">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1l-2.2 2.2z"/></svg>
@@ -746,7 +765,7 @@ table.cmp{width:100%; border-collapse:collapse}
       <p class="mh-support">Bike repairs and maintenance at your home or office.</p>
       <p class="mh-region">Broward County &amp; South Florida</p>
 
-      <a class="mh-reviews" href="https://g.page/marccycling/review" target="_blank" rel="noopener">
+      <a class="mh-reviews" href="https://g.page/marccycling" target="_blank" rel="noopener">
         <span class="mh-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
         <span>100+ Google Reviews</span>
       </a>
@@ -776,6 +795,36 @@ table.cmp{width:100%; border-collapse:collapse}
       <figcaption><b>Marc</b><span>Your mechanic</span></figcaption>
     </figure>
 
+  </div>
+</section>
+
+<!-- ================= WHAT DO YOU NEED (escolha por necessidade, 29/11/2026) ================= -->
+<section class="need-sec" id="need" aria-labelledby="need-title">
+  <div class="wrap">
+    <h2 id="need-title">What do you need?</h2>
+    <div class="need-grid">
+      <a class="need" href="#flat"><b>Flat tire repair</b><span>From $60 + tube</span></a>
+      <a class="need" href="#pricing"><b>Bike tune-up</b><span>From $95</span></a>
+      <a class="need" href="#ebike"><b>E-bike service</b><span>From $185</span></a>
+      <a class="need" href="#assembly"><b>New bike assembly</b><span>$169, e-bike $269</span></a>
+      <a class="need ask" href="https://wa.me/17542525245?text=Hi%20Marc%2C%20I%27m%20not%20sure%20what%20my%20bike%20needs." target="_blank" rel="noopener" onclick="trackWhatsApp()"><b>Not sure what your bike needs?</b><span>Talk to Marc</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW WE WORK WITH YOU (bloco de confianca, regras confirmadas pelo Caetano em 29/11/2026) ================= -->
+<section class="trust-sec" id="trust" aria-labelledby="trust-title">
+  <div class="wrap">
+    <div class="trust-box">
+      <h2 id="trust-title">How we work with you</h2>
+      <ul>
+        <li>Marc does the work himself.</li>
+        <li>You get the price before any work starts.</li>
+        <li>If your bike needs a part that wasn't in the quote, we show you the price first and only install it with your OK.</li>
+        <li>Something not right after the service? Tell us within 15 days and we make it right at no charge.</li>
+        <li>What we don't do: wiring, soldering or electrical fault testing.</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -913,8 +962,8 @@ table.cmp{width:100%; border-collapse:collapse}
     <div class="steps">
       <div class="step">
         <div class="n">1</div>
-        <h3>Call or WhatsApp</h3>
-        <p>Tell us what's going on with your bike. Quick, friendly, and in your language.</p>
+        <h3>Pick your service</h3>
+        <p>Book a Saturday or Sunday visit online. Not sure what you need? Call or WhatsApp and Marc will tell you.</p>
       </div>
       <div class="step">
         <div class="n">2</div>
@@ -933,7 +982,7 @@ table.cmp{width:100%; border-collapse:collapse}
            alt="The Marc Cycling vehicle, a white VW Taos with the yellow Marc Cycling Mobile Bike Repair magnet and the phone number (754) 252-5245 on the door, tailgate open, a bike on the rack, and the Park Tool repair stand, floor pump and tool kits set out next to it.">
       <figcaption class="veh-txt">
         <b>This is what shows up</b>
-        <p>No big van, no shop truck. A white VW Taos with the repair stand, the tools and the parts for most jobs already in the back.</p>
+        <p>A white VW Taos with the repair stand, the tools and the parts for most jobs already in the back.</p>
       </figcaption>
     </figure>
 
@@ -1253,17 +1302,17 @@ table.cmp{width:100%; border-collapse:collapse}
       <h2>5.0 stars. Over 100 reviews. Zero below five.</h2>
     </div>
     <div class="rev-top">
-      <a class="rev-stat" href="https://g.page/marccycling/review" target="_blank" rel="noopener">
+      <a class="rev-stat" href="https://g.page/marccycling" target="_blank" rel="noopener">
         <div class="big">5.0</div>
         <div class="ss">★★★★★</div>
         <div class="lbl">Perfect rating on Google</div>
         <div class="rev-badge">Over 100 five-star reviews · as of October 2026</div>
       </a>
       <a class="qr" href="https://g.page/marccycling/review" target="_blank" rel="noopener">
-        <img src="img/qr-google.png" width="400" height="400" loading="lazy" decoding="async" alt="Scan or click to read Marc Cycling reviews on Google">
+        <img src="img/qr-google.png" width="400" height="400" loading="lazy" decoding="async" alt="Scan or click to leave a review for Marc Cycling on Google">
         <div class="qt">
-          <b>Read our reviews</b>
-          <p>On your phone, scan the code. On a computer, just click here to see what riders across South Florida say on Google.</p>
+          <b>Customer? Scan to leave a review</b>
+          <p>On your phone, scan the code. On a computer, just click here to write your review on Google.</p>
         </div>
       </a>
     </div>
@@ -1301,7 +1350,7 @@ table.cmp{width:100%; border-collapse:collapse}
       </div>
     </div>
     <div style="text-align:center; margin-top:36px">
-      <a class="btn-ghost" href="https://g.page/marccycling/review" target="_blank" rel="noopener">Read all our reviews on Google →</a>
+      <a class="btn-ghost" href="https://g.page/marccycling" target="_blank" rel="noopener">Read all our reviews on Google →</a>
     </div>
   </div>
 </section>
