@@ -20,8 +20,8 @@
 - E-Bike Gold: from $250
 - E-bike tire replacement: $165 front or rear wheel, plus tire and tube
 - E-bike display, controller or motor installation: $165 per part, plus the part
-- New bike assembly: $125
-- New e-bike assembly: $195 to $245 (depends on model, box size and accessories)
+- New bike assembly: $169
+- New e-bike assembly: $269
 - Diagnostic visit (any bike, when the problem is unknown): $95, taken off the bill if the customer goes ahead with the repair
 
 ## Service area
