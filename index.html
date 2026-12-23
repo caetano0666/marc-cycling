@@ -728,6 +728,12 @@ table.cmp{width:100%; border-collapse:collapse}
 </head>
 <body>
 
+<!-- HOLIDAY BANNER: hides itself from Jan 2, 2027 (ET). Remove after the holidays. -->
+<div id="holiday-bar" style="background:#F5B700;color:#111;text-align:center;font:600 15px/1.4 Inter,sans-serif;padding:9px 16px">
+  <b>Holiday hours:</b> Dec 24, 25, 31 and Jan 1, 9am to 5pm. We come to you. <a href="/book/" style="color:#111;font-weight:700;text-decoration:underline">Book now</a>
+</div>
+<script>if(Date.now()>=Date.parse("2027-01-02T00:00:00-05:00")){var hb=document.getElementById("holiday-bar");if(hb)hb.remove();}</script>
+
 <!-- ================= HEADER ================= -->
 <header>
   <div class="wrap nav">
@@ -1643,7 +1649,7 @@ table.cmp{width:100%; border-collapse:collapse}
         "dayOfWeek": ["Saturday", "Sunday"],
         "opens": "07:00",
         "closes": "17:00"
-      }],
+      }, { "@type": "OpeningHoursSpecification", "opens": "09:00", "closes": "17:00", "validFrom": "2026-12-24", "validThrough": "2026-12-25" }, { "@type": "OpeningHoursSpecification", "opens": "09:00", "closes": "17:00", "validFrom": "2026-12-31", "validThrough": "2027-01-01" }],
       "paymentAccepted": "Zelle, Venmo, Apple Pay, Check, Cash",
       "currenciesAccepted": "USD",
       "hasOfferCatalog": {

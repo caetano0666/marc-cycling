@@ -221,6 +221,12 @@ footer{background:#08080a; border-top:1px solid var(--line); padding:50px 0 120p
 </head>
 <body>
 
+<!-- HOLIDAY BANNER: hides itself from Jan 2, 2027 (ET). Remove after the holidays. -->
+<div id="holiday-bar" style="background:#F5B700;color:#111;text-align:center;font:600 15px/1.4 Inter,sans-serif;padding:9px 16px">
+  <b>Holiday hours:</b> Dec 24, 25, 31 and Jan 1, 9am to 5pm. We come to you. Pick your time below.
+</div>
+<script>if(Date.now()>=Date.parse("2027-01-02T00:00:00-05:00")){var hb=document.getElementById("holiday-bar");if(hb)hb.remove();}</script>
+
 <!-- ================= HEADER ================= -->
 <header>
   <div class="wrap nav">
