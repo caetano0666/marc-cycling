@@ -23,14 +23,14 @@ Decisao registrada: `#organization` foi fundido em `#localbusiness` (LocalBusine
 Marc Cycling ─ legalName ─→ Marc Cycling LLC
 Marc Cycling ─ founder ──→ Caetano Marc Zammataro (Person #person-caetano)
 Caetano ────── worksFor ─→ Marc Cycling
-Marc Cycling ─ provides ─→ Flat Tire Repair (standard $49+, e-bike $120+) [SUPERADO EM 10/11/2026: standard $60+, e-bike $140/$165+]
-Marc Cycling ─ provides ─→ Tune-Ups Bronze $95 / Silver $140 / Gold $215
-Marc Cycling ─ provides ─→ E-Bike Service Silver $150 / Gold $220
+Marc Cycling ─ provides ─→ Flat Tire Repair (standard $95, additional same visit $60, e-bike from $165, e-dirt bike from $250; + tube)
+Marc Cycling ─ provides ─→ Tune-Ups Bronze $95 / Silver $165 / Gold $240
+Marc Cycling ─ provides ─→ E-Bike Service Silver $185 / Gold $250
 Marc Cycling ─ serves ───→ Broward County + Fort Lauderdale, Hollywood, Pembroke Pines,
                             Pompano Beach, Coral Springs, Davie, Plantation, Sunrise,
                             Weston, Miramar, Coconut Creek, Miami (FL)
 Marc Cycling ─ hasWebsite → marccycling.com (#website)
-Marc Cycling ─ booking ──→ /book (+ https://calendar.app.google/XbpMuHghJ2v7AP5z6)
+Marc Cycling ─ booking ──→ /book (WhatsApp ou telefone)
 Marc Cycling ─ sameAs ───→ https://g.page/marccycling (Google Business Profile)
 Marc Cycling ─ FAQ ──────→ /#faq (visivel + FAQPage schema)
 Marc Cycling ─ reviews ──→ Google (5.0, 115+, exibidas no site com link para a fonte)

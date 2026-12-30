@@ -7,10 +7,10 @@ Perfil: https://g.page/marccycling. O GBP e a fonte primaria que Google e IAs co
 - [ ] Categoria primaria: "Bicycle repair shop" (a mais especifica que o Google oferece; o modelo movel se expressa pela area de servico e endereco oculto).
 - [ ] Categorias secundarias reais: ex. "Bicycle assembly service" se disponivel. Nao empilhar categoria falsa.
 - [ ] Modelo service-area business: endereco OCULTO, areas de servico definidas (ate 20, use as cidades do site: Fort Lauderdale, Hollywood, Pembroke Pines, Pompano Beach, Coral Springs, Davie, Plantation, Sunrise, Weston, Miramar, Coconut Creek, Miami).
-- [ ] Telefone: (754) 252-5245. Website: https://marccycling.com. Link de agendamento: https://marccycling.com/book/ (ou o link direto do Google Calendar).
+- [ ] Telefone: (754) 252-5245. Website: https://marccycling.com. Link de agendamento: https://marccycling.com/book/.
 - [ ] Horario: sabado e domingo, 7am-5pm (igual ao site).
 - [ ] Descricao: usar a descricao do docs-geo/business.json (mobile, Broward/South Florida, trilingue, precos publicados).
-- [ ] Servicos cadastrados com os precos "from" aprovados (Bronze $95, Silver $140, Gold $215, E-Bike $150/$220, Flat $49/$120). [SUPERADO EM 10/11/2026: E-Bike $185/$250, Flat $60 e e-bike $140/$165, diagnostico $95, pastilha e-bike $120/$150, instalacao eletrica $165 por peca]
+- [ ] Servicos cadastrados com os precos de 2027 que estao em docs-geo/business.json (minimo $95 por visita, sem taxa de deslocamento).
 - [ ] Idiomas/atributos: espanhol e portugues, se o campo existir.
 
 ## Rotina (o que move o ponteiro)

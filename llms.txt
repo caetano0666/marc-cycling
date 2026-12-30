@@ -12,7 +12,7 @@
 
 ## Services and prices (2027)
 
-$95 minimum labor service per visit. No additional travel fee. Parts extra unless specified.
+$95 minimum service per visit. No additional travel fee. Parts extra unless specified.
 
 - Diagnostic visit: $95, credited toward the repair if approved; free phone estimates.
 - Bronze safety inspection: $95.
@@ -20,7 +20,7 @@ $95 minimum labor service per visit. No additional travel fee. Parts extra unles
 - Gold tune-up: $240.
 - E-bike Silver tune-up: $185.
 - E-bike Gold tune-up: $250.
-- Standard flat repair: $95 + tube; second standard flat repair in the same visit: $60 + tube.
+- Standard flat repair: $95 + tube; each additional standard flat repair in the same visit: $60 + tube.
 - E-bike flat repair: from $165 + tube.
 - E-dirt bike flat repair: from $250 + tube.
 - Tubeless sealant service: $95 per wheel, sealant included.
@@ -37,9 +37,9 @@ $95 minimum labor service per visit. No additional travel fee. Parts extra unles
 
 Broward and Miami-Dade counties. Broward: Fort Lauderdale, Hollywood, Pembroke Pines, Pompano Beach, Coral Springs, Davie, Plantation, Sunrise, Weston, Miramar, Coconut Creek. Miami-Dade: Miami, Miami Beach, Coral Gables, Doral, Kendall, Sweetwater, Hialeah, Hialeah Gardens, Miami Springs, Virginia Gardens, Miami Lakes.
 
-## Trip fee, diagnostic visit and cancellation
+## Travel, diagnostic visit and cancellation
 
-Free estimates by phone, always. Travel is included in the service price. The minimum labor service is $95 per visit. If the problem is unknown, a $95 diagnostic visit applies, credited toward the repair if approved. If declined, or the problem needs the manufacturer, the $95 covers the diagnostic. There is no fee to cancel or reschedule an appointment; a no-show (a reservation that was not canceled) is charged the $95 visit fee.
+Free estimates by phone, always. Travel is included in the service price. The minimum service is $95 per visit. If the problem is unknown, a $95 diagnostic visit applies, credited toward the repair if approved. If declined, or the problem needs the manufacturer, the $95 covers the diagnostic. There is no fee to cancel or reschedule an appointment; a no-show (a reservation that was not canceled) is charged $95.
 
 ## Payment
 
