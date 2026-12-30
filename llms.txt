@@ -10,20 +10,28 @@
 - Languages: English, Portuguese, Spanish
 - Rating: 5.0 on Google (over 100 reviews, as of October 2026), see https://g.page/marccycling
 
-## Services and prices (labor only, parts not included; prices updated November 2026)
+## Services and prices (2027)
 
-- Flat tire, standard bike: $60 + tube (tubes run $28 to $45)
-- Flat tire, e-bike: $165 + tube, front or rear wheel
-- Flat tire, e-dirt bike (heavy moto-style wheel): $250 + tube
-- Bronze tune-up: from $95 (35-point safety inspection, chain lube, tire pressure, bolt check)
-- Silver tune-up: from $140 (Bronze + derailleur and brake adjustment, wheel truing, test ride)
-- Gold tune-up: from $215 (Silver + full wash, drivetrain degrease, bearing check, frame polish)
-- E-Bike Silver: from $185
-- E-Bike Gold: from $250
-- E-bike display, controller or motor installation: $165 per part, plus the part
-- New bike assembly: $169
-- New e-bike assembly: $269
-- Diagnostic visit (any bike, when the problem is unknown): $95, taken off the bill if the customer goes ahead with the repair
+$95 minimum labor service per visit. No additional travel fee. Parts extra unless specified.
+
+- Diagnostic visit: $95, credited toward the repair if approved; free phone estimates.
+- Bronze safety inspection: $95.
+- Silver tune-up: $165.
+- Gold tune-up: $240.
+- E-bike Silver tune-up: $185.
+- E-bike Gold tune-up: $250.
+- Standard flat repair: $95 + tube; second standard flat repair in the same visit: $60 + tube.
+- E-bike flat repair: from $165 + tube.
+- E-dirt bike flat repair: from $250 + tube.
+- Tubeless sealant service: $95 per wheel, sealant included.
+- Standard bike assembly: $180.
+- E-bike assembly: $240.
+- E-dirt bike assembly: by quote.
+- Minor brake or gear adjustments: from $95.
+- E-bike display, controller or motor installation: from $165 per part, part extra.
+- Other component installations: by quote.
+- Multiple bikes in the same visit: up to 10% off labor; $95 minimum per visit still applies.
+- Tubes run $28 to $45 depending on size.
 
 ## Service area
 
@@ -31,7 +39,7 @@ Broward and Miami-Dade counties. Broward: Fort Lauderdale, Hollywood, Pembroke P
 
 ## Trip fee, diagnostic visit and cancellation
 
-Free estimates by phone, always. If the customer already knows what they need, there is no trip fee: they pay for the work only. If the problem is unknown, it is a $95 diagnostic visit. If the customer goes ahead with the repair, the $95 comes off the bill. If they decide not to, or the problem needs the manufacturer, the $95 covers the visit. There is no fee to cancel or reschedule an appointment; a no-show (a reservation that was not canceled) is charged the $95 visit fee.
+Free estimates by phone, always. Travel is included in the service price. The minimum labor service is $95 per visit. If the problem is unknown, a $95 diagnostic visit applies, credited toward the repair if approved. If declined, or the problem needs the manufacturer, the $95 covers the diagnostic. There is no fee to cancel or reschedule an appointment; a no-show (a reservation that was not canceled) is charged the $95 visit fee.
 
 ## Payment
 

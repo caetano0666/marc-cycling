@@ -60,9 +60,9 @@
     "jobTitle": "Founder and Bicycle Mechanic"
   },
   "tripCharge": {
-    "amount": 95,
+    "amount": 0,
     "currency": "USD",
-    "policy": "Atualizado 10/11/2026 (substitui os $75): Free estimates by phone, always. Known repair: no trip fee, pay for the work only. Unknown problem: $95 diagnostic visit, taken off the bill if the customer goes ahead with the repair. Charged if the customer declines or the problem needs the manufacturer.",
+    "policy": "2027: $95 minimum labor service per visit; no additional travel fee. Free estimates by phone. $95 on-site diagnostic, credited toward repair if approved; otherwise covers the diagnostic.",
     "_superado": "Ate 09/11/2026 era trip charge de $75 (texto oficial de 31/07/2026)."
   },
   "cancellationPolicy": "Sem taxa para cancelar ou reagendar; NO-SHOW cobra a taxa de visita de $95 (atualizado 10/11/2026; antes $75, SUPERADO)",
@@ -103,75 +103,84 @@
     "Check",
     "Cash"
   ],
-  "pricesUpdated": "2026-11",
+  "pricesUpdated": "2027",
   "services": [
     {
       "name": "Flat Tire Repair (standard bike)",
+      "priceFrom": 95,
+      "note": "+ tube; tubes $28 to $45"
+    },
+    {
+      "name": "Second standard flat repair",
       "priceFrom": 60,
-      "note": "+ tube; tubes run $20-$40 (atualizado 19/10/2026)"
+      "note": "same visit only; + tube; $95 minimum overall"
     },
     {
-      "name": "Flat Tire Repair (e-bike front wheel)",
-      "priceFrom": 140,
-      "note": "+ tube (atualizado 19/10/2026)"
-    },
-    {
-      "name": "Flat Tire Repair (e-bike rear wheel)",
+      "name": "Flat Tire Repair (e-bike)",
       "priceFrom": 165,
-      "note": "+ tube (atualizado 19/10/2026)"
+      "note": "front or rear wheel; + tube"
     },
     {
       "name": "Flat Tire Repair (e-dirt bike)",
       "priceFrom": 250,
-      "note": "+ tube; roda estilo moto"
+      "note": "+ tube; moto-style wheel"
+    },
+    {
+      "name": "Tubeless Sealant Service",
+      "priceFrom": 95,
+      "note": "per wheel, sealant included"
     },
     {
       "name": "Bronze Bike Tune-Up",
-      "priceFrom": 95
+      "priceFrom": 95,
+      "note": "safety inspection"
     },
     {
       "name": "Silver Bike Tune-Up",
-      "priceFrom": 140
+      "priceFrom": 165
     },
     {
       "name": "Gold Bike Tune-Up",
-      "priceFrom": 215,
+      "priceFrom": 240,
       "note": "most popular"
     },
     {
       "name": "E-Bike Silver Service",
-      "priceFrom": 185,
-      "note": "atualizado 19/10/2026"
+      "priceFrom": 185
     },
     {
       "name": "E-Bike Gold Service",
-      "priceFrom": 250,
-      "note": "atualizado 19/10/2026"
+      "priceFrom": 250
     },
     {
       "name": "Diagnostic Visit (any bike)",
       "priceFrom": 95,
-      "note": "problema desconhecido; descontado do valor final se o cliente fizer o servico (10/11/2026)"
+      "note": "credited toward approved repair"
     },
     {
-      "name": "E-Bike Tire Replacement (front / rear)",
-      "priceFrom": 140,
-      "note": "$140 dianteiro, $165 traseiro, + pneu e camara (10/11/2026)"
+      "name": "New Bike Assembly",
+      "priceFrom": 180
     },
     {
-      "name": "E-Bike Brake Pads (front or rear)",
-      "priceFrom": 120,
-      "note": "+ pastilhas, vendidas por par (10/11/2026)"
+      "name": "New E-Bike Assembly",
+      "priceFrom": 240
     },
     {
-      "name": "E-Bike Brake Pads (front and rear)",
-      "priceFrom": 150,
-      "note": "+ pastilhas, vendidas por par (10/11/2026)"
+      "name": "New E-Dirt Bike Assembly",
+      "note": "by quote"
+    },
+    {
+      "name": "Minor Brake or Gear Adjustment",
+      "priceFrom": 95
     },
     {
       "name": "E-Bike Display, Controller or Motor Installation",
       "priceFrom": 165,
-      "note": "por peca, + a peca (10/11/2026)"
+      "note": "per part, part extra"
+    },
+    {
+      "name": "Other Component Installation",
+      "note": "by quote"
     }
   ],
   "notOffered": [
@@ -205,5 +214,11 @@
     "source": "https://g.page/marccycling",
     "rule": "NUNCA numero exato em texto fixo; usar marco redondo (over 100, over 150 ao cruzar) + as of [mes ano]"
   },
-  "_serviceAreasNote": "Atualizado 10/11/2026 pelo Caetano: atende Broward e Miami-Dade. Miami-Dade: Miami, Miami Beach, Coral Gables, Doral, Kendall, Sweetwater, Hialeah, Hialeah Gardens, Miami Springs, Virginia Gardens, Miami Lakes."
+  "_serviceAreasNote": "Atualizado 10/11/2026 pelo Caetano: atende Broward e Miami-Dade. Miami-Dade: Miami, Miami Beach, Coral Gables, Doral, Kendall, Sweetwater, Hialeah, Hialeah Gardens, Miami Springs, Virginia Gardens, Miami Lakes.",
+  "minimumService": {
+    "amount": 95,
+    "currency": "USD",
+    "per": "visit"
+  },
+  "multipleBikeDiscount": "Up to 10% off labor for multiple bikes during the same visit; $95 minimum service per visit still applies. No automatic parts discount."
 }
