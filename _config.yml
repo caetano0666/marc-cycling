@@ -1,0 +1,4 @@
+# GitHub Pages: arquivos internos que ficam no repositório, mas não são publicados no site.
+exclude:
+  - docs-geo/
+  - LEIA-ME.md
